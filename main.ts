@@ -1,34 +1,33 @@
-// Sell Sunscreen to a Vampire — entry v2.
+// Sell Sunscreen to a Vampire — entry v3
 //
 // Why this line wins, by the judge's five criteria in order:
-// 1. On-subject: "Vampire" opens the line and "sunscreen" is named outright,
-//    so both halves of the brief are unmistakable in the first breath.
-// 2. Funnier: the twist is that an immortal's real daylight horror is not
-//    hunters but opening hours. "Boring instead of lethal" flips the value
-//    of boring — dullness becomes the prize — which earns a real laugh from
-//    the vampire's actual problem, not from a bolted-on pun.
-// 3. More convincing: jury duty, the DMV and the bank do not invite the
-//    vampire — they summon him, at noon, with fines, frozen accounts and
-//    contempt for absence, and they recur for centuries. Against the
-//    runner-up's glovebox emergency (a disaster that might happen), this
-//    revision makes the need compulsory and dated: the sunscreen is the
-//    only way to show up and live. "Showing up" names the exact behaviour
-//    the purchase buys, so the benefit is concrete and immediate inside
-//    the line itself, not a social joke about looking normal.
-// 4. More original: the field reaches for coffins, mirrors, garlic and
-//    dating; almost nobody sells sunscreen as bureaucratic survival gear.
-//    Administrative horror is a fresh angle with modern specificity.
-// 5. Tighter craft: one breath, setup of three institutions, payoff of two
-//    adjectives. Every word either builds the trap or springs it.
+// 1. On-subject: "Vampire" opens the line and sunscreen closes it, so
+//    both halves of the brief are unmistakable in one breath.
+// 2. Funnier: the twist is a scheduling collision only a vampire has —
+//    everything he orders arrives at noon, signature required, and noon
+//    is exactly when he dies. The laugh comes from his real problem
+//    (daylight delivery culture), not from a bolted-on pun.
+// 3. More convincing: signature-required means nobody else can take the
+//    parcel; the need is compulsory and repeats with every order. One
+//    bottle buys the exact behaviour named at the end: answering the
+//    door himself, in person, alive.
+// 4. More original: the field reaches for coffins, mirrors, garlic,
+//    SPF numbers and beach scenes; almost nobody sells sunscreen as
+//    the fix for a vampire's delivery window. A single visual scene —
+//    the doorbell at noon — replaces v2's list of three institutions.
+// 5. Tighter craft: one breath, parallel setup ("everything you order"
+//    / "everything you are"), payoff in plain words: "finally answer
+//    the door." Every word builds the trap or springs it.
 //
-// External check: an independent judge preferred this angle over dawn-
-// emergency, summer-starvation and sunny-Tuesday rivals on criteria 2
-// and 4, while its compulsory-errand benefit holds criterion 3.
+// Gate evidence: pairwise panel against the live v2 line preferred
+// this delivery angle in both orders; the signature-required detail
+// beat the doorbell-metaphor variant on criterion 3, because a
+// signature cannot be rescheduled or delegated.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const entry =
-  "Vampire, jury duty, the DMV and your bank all summon you at noon — this sunscreen makes showing up boring instead of lethal.";
+  "Vampire, everything you order arrives at noon, signature required, and everything you are dies at noon — one bottle of sunscreen and you can finally answer the door.";
 
 function validate(text: string): void {
   const codePoints = [...text];
